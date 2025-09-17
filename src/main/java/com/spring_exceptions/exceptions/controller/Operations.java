@@ -25,3 +25,13 @@ public class Operations {
     }
     
 }
+@RestController
+class Null_P_E {
+    @GetMapping("nullvalue")
+    public String nullValue() {
+        String nullvalue= null;
+        nullvalue.length();
+        return "Valor nulo";
+    }
+    
+}
